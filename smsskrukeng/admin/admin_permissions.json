@@ -1,0 +1,47 @@
+{
+  "role": {
+    "code": "admin",
+    "name": "Admin",
+    "description": "ผู้ดูแลระบบหลัก จัดการได้ทุกโมดูล"
+  },
+  "actions": [
+    "view",
+    "create",
+    "update",
+    "delete",
+    "cancel",
+    "approve",
+    "reject",
+    "configure",
+    "manage_users",
+    "manage_permissions",
+    "report",
+    "export",
+    "audit"
+  ],
+  "modules": [
+    { "code": "system", "name": "จัดการระบบ" },
+    { "code": "personnel_basic", "name": "ข้อมูลพื้นฐานครูและบุคลากร" },
+    { "code": "planning", "name": "การวางแผน" },
+    { "code": "finance", "name": "การเงินและบัญชี" },
+    { "code": "mail", "name": "ไปรษณีย์" },
+    { "code": "meeting_room", "name": "จองห้องประชุม" },
+    { "code": "duty_attendance", "name": "การปฏิบัติราชการ" },
+    { "code": "leave", "name": "การลา" },
+    { "code": "official_trip", "name": "การขออนุญาตไปราชการ" },
+    { "code": "document_cabinet", "name": "ตู้เอกสาร" },
+    { "code": "news_report", "name": "รายงานข่าว" },
+    { "code": "education_standard", "name": "มาตรฐานการศึกษา" },
+    { "code": "student_basic", "name": "ข้อมูลพื้นฐานนักเรียน" },
+    { "code": "student_attendance", "name": "การมาเรียน" },
+    { "code": "student_saving", "name": "ออมทรัพย์นักเรียน" },
+    { "code": "student_health", "name": "ตรวจสุขภาพนักเรียน" },
+    { "code": "achievement", "name": "ผลสัมฤทธิ์ทางการเรียน" },
+    { "code": "book_register", "name": "ทะเบียนหนังสือราชการ" },
+    { "code": "class_attendance", "name": "การเข้าชั้นเรียน" },
+    { "code": "exam", "name": "ระบบทดสอบการศึกษา" },
+    { "code": "acting_director", "name": "ระบบรักษาราชการแทน" }
+  ],
+  "permission_rule": "Admin gets every action in every module."
+}
+

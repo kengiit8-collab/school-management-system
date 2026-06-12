@@ -1,0 +1,35 @@
+# Local runtime configuration
+smsskrukeng/config/config.local.php
+.env
+.env.*
+!.env.example
+
+# Dependency directories
+vendor/
+node_modules/
+
+# Build and cache output
+dist/
+build/
+coverage/
+.cache/
+.phpunit.cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Local database/export artifacts
+*.sql.gz
+*.dump
+*.bak
